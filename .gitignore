@@ -4,3 +4,5 @@ __pycache__/
 monitoring/grafana/data/
 monitoring/grafana/logs/
 monitoring/prometheus/data/
+monitoring/.run/grafana.pid
+monitoring/.run/prometheus.pid
